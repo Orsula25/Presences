@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presencedal\\servicesdal\\professoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|solutionrelative:presencedal\\servicesdal\\professoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presencedal\\mappers\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|solutionrelative:presencedal\\mappers\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88AAA876-BF6B-4744-B6D5-0B8F17B64F8B}|Presences\\Presences.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presences\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88AAA876-BF6B-4744-B6D5-0B8F17B64F8B}|Presences\\Presences.csproj|solutionrelative:presences\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presence.common\\repositories\\iprofessorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|solutionrelative:presence.common\\repositories\\iprofessorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presence.common\\repositories\\iregisterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|solutionrelative:presence.common\\repositories\\iregisterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presencedal\\presencesdal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|solutionrelative:presencedal\\presencesdal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presencedal\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|solutionrelative:presencedal\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presencedal\\entities\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF00C65-71DC-4EF4-B736-E6544D080B2F}|PresenceDAL\\PresencesDAL.csproj|solutionrelative:presencedal\\entities\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presence.common\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|solutionrelative:presence.common\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presence.common\\repositories\\icrudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA92B44-C281-4747-8807-BC90D67B1BB0}|Presence.Common\\Presence.Common.csproj|solutionrelative:presence.common\\repositories\\icrudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88AAA876-BF6B-4744-B6D5-0B8F17B64F8B}|Presences\\Presences.csproj|c:\\users\\o.karmous\\source\\repos\\applicationasp.netmvc\\presences\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88AAA876-BF6B-4744-B6D5-0B8F17B64F8B}|Presences\\Presences.csproj|solutionrelative:presences\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfessoService.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\ServicesDal\\ProfessoService.cs",
+              "RelativeDocumentMoniker": "PresenceDAL\\ServicesDal\\ProfessoService.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\ServicesDal\\ProfessoService.cs",
+              "RelativeToolTip": "PresenceDAL\\ServicesDal\\ProfessoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:45:15.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\Mappers\\Mapper.cs",
+              "RelativeDocumentMoniker": "PresenceDAL\\Mappers\\Mapper.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\Mappers\\Mapper.cs",
+              "RelativeToolTip": "PresenceDAL\\Mappers\\Mapper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:32:52.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRegisterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\IRegisterRepository.cs",
+              "RelativeDocumentMoniker": "Presence.Common\\Repositories\\IRegisterRepository.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\IRegisterRepository.cs",
+              "RelativeToolTip": "Presence.Common\\Repositories\\IRegisterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:24:57.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProfessorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\IProfessorRepository.cs",
+              "RelativeDocumentMoniker": "Presence.Common\\Repositories\\IProfessorRepository.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\IProfessorRepository.cs",
+              "RelativeToolTip": "Presence.Common\\Repositories\\IProfessorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:11:35.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presences\\appsettings.json",
+              "RelativeDocumentMoniker": "Presences\\appsettings.json",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presences\\appsettings.json",
+              "RelativeToolTip": "Presences\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-23T09:16:12.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PresencesDAL",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\PresencesDAL.csproj",
+              "RelativeDocumentMoniker": "PresenceDAL\\PresencesDAL.csproj",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\PresencesDAL.csproj",
+              "RelativeToolTip": "PresenceDAL\\PresencesDAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-23T10:29:32.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "PresenceDAL\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\Entities\\Student.cs",
+              "RelativeToolTip": "PresenceDAL\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:29:46.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "Presence.Common\\Repositories\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\IStudentRepository.cs",
+              "RelativeToolTip": "Presence.Common\\Repositories\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:22:48.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICRUDRepository.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\ICRUDRepository.cs",
+              "RelativeDocumentMoniker": "Presence.Common\\Repositories\\ICRUDRepository.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presence.Common\\Repositories\\ICRUDRepository.cs",
+              "RelativeToolTip": "Presence.Common\\Repositories\\ICRUDRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:12:29.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Professor.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\Entities\\Professor.cs",
+              "RelativeDocumentMoniker": "PresenceDAL\\Entities\\Professor.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\PresenceDAL\\Entities\\Professor.cs",
+              "RelativeToolTip": "PresenceDAL\\Entities\\Professor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:55:02.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presences\\Program.cs",
+              "RelativeDocumentMoniker": "Presences\\Program.cs",
+              "ToolTip": "C:\\Users\\O.karmous\\source\\repos\\ApplicationASP.netMVC\\Presences\\Program.cs",
+              "RelativeToolTip": "Presences\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:18:58.02Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
